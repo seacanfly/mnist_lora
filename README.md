@@ -1,1 +1,1 @@
-# mnist_lora
+# LoRA MNIST 分类器
